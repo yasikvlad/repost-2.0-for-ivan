@@ -27,13 +27,19 @@ curl -fsSL https://repost-for-ivan.vercel.app/install.sh | bash
 
 ```
 .
-├── index.html              ← Vercel-страница со всем разбором
-├── install.sh              ← Установщик skill для Claude Code
+├── index.html                       ← Vercel-страница со всем разбором
+├── install.sh                       ← Установщик skill для Claude Code
 ├── claude-skill/
-│   ├── SKILL.md            ← Skill-определение (+ контекст)
-│   └── DNA.md              ← Полный портрет клиента с цитатами
-├── README.md               ← Этот файл
-└── vercel.json             ← Конфиг деплоя
+│   ├── SKILL.md                     ← Манифест + индекс артефактов
+│   ├── SESSION.md                   ← Полный транскрипт чата
+│   └── artifacts/
+│       ├── 01-notebooks-summary.md  ← Обзор 3 NotebookLM-баз
+│       ├── 02-icp-analysis.md       ← ICP-сравнение и решение
+│       ├── 03-killer-feature.md     ← P&L дашборд: почему именно он
+│       ├── 04-dna-client.md         ← Полное ДНК с цитатами
+│       └── 05-positioning.md        ← Месседж, hooks, pricing
+├── README.md
+└── vercel.json
 ```
 
 ## Контекст

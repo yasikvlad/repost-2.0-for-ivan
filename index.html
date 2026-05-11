@@ -651,7 +651,7 @@
 <section id="install" class="max-w-5xl mx-auto px-5 py-20">
   <p class="text-xs uppercase tracking-widest text-accent font-semibold mb-3">06 · Установить себе</p>
   <h2 class="text-3xl md:text-4xl font-bold mb-2">Один клик — и rePost-знания у тебя в Claude</h2>
-  <p class="text-slate-400 mb-8">Установит Claude-skill: вся стратегия, ДНК клиента, ссылки на ноутбуки. Активируется командой <code class="font-mono text-accent bg-ink-800 px-2 py-0.5 rounded">/repost-2.0</code> в любой сессии Claude Code.</p>
+  <p class="text-slate-400 mb-8">Установит Claude-skill: <strong class="text-white">полную сессию + 5 структурированных артефактов</strong>. Активируется командой <code class="font-mono text-accent bg-ink-800 px-2 py-0.5 rounded">/repost-2.0</code> в любой сессии Claude Code.</p>
 
   <div class="rounded-2xl border border-accent/30 bg-accent/5 p-6 mb-6">
     <p class="text-sm text-slate-300 mb-3">Открой Terminal и вставь одну команду:</p>
@@ -659,7 +659,21 @@
       <pre id="install-cmd" class="flex-1 bg-ink-900 border border-white/10 rounded-xl p-4 font-mono text-xs text-accent overflow-x-auto"><code>curl -fsSL https://repost-for-ivan.vercel.app/install.sh | bash</code></pre>
       <button onclick="navigator.clipboard.writeText(document.querySelector('#install-cmd code').textContent); this.textContent='✓ Скопировано'" class="copy-btn px-4 rounded-xl bg-accent text-ink-950 font-semibold text-sm hover:bg-accent-soft transition">Скопировать</button>
     </div>
-    <p class="text-xs text-slate-500 mt-3">Скрипт создаёт <span class="font-mono">~/.claude/skills/repost-2.0/SKILL.md</span> и пишет одну строку в твой <span class="font-mono">MEMORY.md</span>. Ничего больше не трогает. Безопасно.</p>
+    <p class="text-xs text-slate-500 mt-3">Скрипт создаёт <span class="font-mono">~/.claude/skills/repost-2.0/</span> с 7 файлами (см. ниже). Ничего больше не трогает. Безопасно.</p>
+  </div>
+
+  <div class="rounded-2xl border border-white/10 p-5 mb-6">
+    <p class="text-xs uppercase tracking-widest text-accent font-semibold mb-3">Что окажется у Ивана после install</p>
+    <pre class="bg-ink-900 border border-white/10 rounded-xl p-4 font-mono text-[11px] leading-relaxed overflow-x-auto"><code>~/.claude/skills/repost-2.0/
+├── SKILL.md                          манифест + индекс артефактов
+├── SESSION.md                        полный транскрипт этого чата
+└── artifacts/
+    ├── 01-notebooks-summary.md       обзор 3 NotebookLM-баз
+    ├── 02-icp-analysis.md            ICP-сравнение и решение
+    ├── 03-killer-feature.md          Real-time P&amp;L: почему именно он
+    ├── 04-dna-client.md              полное ДНК с десятками цитат
+    └── 05-positioning.md             месседж, hooks, pricing</code></pre>
+    <p class="text-xs text-slate-400 mt-3">Каждый артефакт — отдельный готовый продукт. Можно использовать в питче, лендинге, презентации, маркетинговом плане. Claude автоматически открывает нужный файл по контексту запроса.</p>
   </div>
 
   <details class="rounded-2xl border border-white/10 p-5">

@@ -1,73 +1,93 @@
 ---
 name: repost-2.0
-description: Стратегический контекст rePost 2.0 — ICP, killer feature, полный портрет клиента (ДНК), ссылки на NotebookLM. Подарок Ивану от Влада Яско, 2026-05-11. Используй когда обсуждаешь rePost 2.0, cross-border логистику для украинских Etsy/Shopify-продавцов, Western Bid, Nova Post Global, ShipStation, конкурентов, GTM, ценовую стратегию или продуктовые решения.
+description: Полный стратегический контекст rePost 2.0 — ICP, killer feature, ДНК клиента, позиционирование, история сессии с Claude Opus 4.7. Подарок Ивану от Влада Яско, 2026-05-11. Используй когда обсуждаешь rePost 2.0, cross-border логистику для украинских Etsy/Shopify-продавцов, Western Bid, Nova Post Global, ShipStation, конкурентов, GTM, ценовую стратегию, продуктовые решения или позиционирование.
 ---
 
-# rePost 2.0 — стратегический контекст
+# rePost 2.0 — стратегический skill для Ивана
 
 > С любовью для Ивана. От Владика 💛
 > Полная страница: https://repost-for-ivan.vercel.app
-> Источник: 3 NotebookLM-базы + сессия с Claude Opus 4.7 от 2026-05-11
 
-## TL;DR
+## Структура skill (что где лежит)
 
-**Целевая аудитория №1:** украинские Etsy Pro / Shopify Mid продавцы, 100–1000+ посилок/мес, доход магазина $10k+/мес, есть наёмные сотрудники. WTP $150–500/мес. Размер сегмента в Украине: ~35–40k активных Etsy + 5–10k Shopify. До $1M ARR нужно ~333 клиента.
+```
+~/.claude/skills/repost-2.0/
+├── SKILL.md                          ← этот файл (индекс + быстрый контекст)
+├── SESSION.md                        ← полный транскрипт чата с Claude
+└── artifacts/
+    ├── 01-notebooks-summary.md       ← обзор 3 NotebookLM-баз
+    ├── 02-icp-analysis.md            ← ICP-сравнение и решение
+    ├── 03-killer-feature.md          ← Real-time P&L: почему именно он
+    ├── 04-dna-client.md              ← полное ДНК с цитатами
+    └── 05-positioning.md             ← месседж, hooks, pricing
+```
 
-**Прорывное решение:** Real-time P&L дашборд по каждому заказу. Не «улучшенная доставка», а финансовая операционка — продавец видит реальную чистую маржу по каждой посылке с учётом ВСЕХ скрытых логистических затрат (fuel surcharge, объёмный вес, страховка, комиссии Etsy/Shopify, возвраты, таможенные доплаты). Lock-in 10/10. Скопировать конкурентам = 9/10.
+## TL;DR — главное (если нет времени читать артефакты)
 
-**Anti-ICP — отсекать жёстким фильтром на онбординге:** C2C-отправители, микро-продавцы &lt;10–30 посилок, дропшипперы.
+**Целевая аудитория №1:** украинские Etsy Pro / Shopify Mid продавцы, 100–1000+ посилок/мес, доход магазина $10k+/мес, есть наёмные сотрудники. WTP $150–500/мес. Размер сегмента в Украине: ~35–40k Etsy + 5–10k Shopify. До $1M ARR нужно ~333 клиента.
 
-**Не фокусироваться (откладываем):** Sleeping Giant (премиум/негабарит) и DTC ЕС/Польша — в этом году нет.
+**Прорывное решение:** Real-time P&L дашборд по каждому заказу. Не «улучшенная доставка», а финансовая операционка — продавец видит реальную чистую маржу с учётом ВСЕХ скрытых логистических затрат. Lock-in 10/10. Скопировать конкурентам = 9/10.
 
-## Текущее состояние rePost
+**Anti-ICP** (отсекать): C2C, микро <10–30 посилок, дропшипперы.
+
+**Откладываем:** Sleeping Giant и DTC ЕС/Польша — не в этом году.
+
+## Текущее состояние rePost 2.0
 
 - ARR: $2M
 - Клиентов: ~300
 - Цель: $20M ARR + оценка $100M+ → экзит к Thoma Bravo (Auctane/ShipStation)
 - Маржа сейчас: 10–20% (как чистый логист). Цель: 75–85% (SaaS)
 
-## Конкуренты
+## Конкуренты (краткий обзор)
 
 **Локальные:**
-- **Western Bid** — главный исторический конкурент (PayPal + Etsy partner). Слабость: устаревший UX, репутационные проблемы
-- **Nova Post Global / Seller One** — главная стратегическая угроза (топ-20 в мире до 2030)
-- **SkladUSA, KeyCRM, Укрпошта** — нишевые
+- Western Bid — главный исторический (PayPal + Etsy partner). Слабость: устаревший UX
+- Nova Post Global / Seller One — главная стратегическая угроза до 2030
+- SkladUSA · KeyCRM · Укрпошта — нишевые
 
 **Глобальные SaaS:**
-- **ShipStation (Auctane)** — US-лидер, перегружен
-- **Sendcloud** — EU-лидер, не работает с Украиной
-- **Easyship** — DDP, скрытые комиссии
-- **Shippo / Pirate Ship / EasyPost** — US lowcost / API
+- ShipStation (Auctane), Sendcloud (EU), Easyship (DDP), Shippo / Pirate Ship / EasyPost
 
 ## Регуляторные триггеры
 
-- **С 08.2025:** США отменили beshпошлинный ввоз $800 (de minimis) → DDP стал must-have
-- **С 02.2026:** Etsy ограничивает API для трекинга → нужен статус Etsy Authorized Partner
+- **С 08.2025:** США отменили de minimis $800 → DDP стал must-have
+- **С 02.2026:** Etsy ограничивает API трекинга → нужен статус Authorized Partner
 - **С 2028:** ЕС вводит IOSS — НДС перекладывается на продавцов
-
-## Полный портрет клиента (ДНК)
-
-См. `DNA.md` рядом с этим файлом — там все цитаты, боли, страхи, мифы, триггеры с источниками.
 
 ## Источники — 3 NotebookLM-базы
 
-1. **rePost 2.0 — Strategy & Market** — TAM/SAM/SOM, юнит-экономика, SaaS valuation, регуляторика ЕС, бенчмарки
-   https://notebooklm.google.com/notebook/cc5a0a64-1b03-42b8-b07d-1e52a2d1ddf5
-2. **rePost 2.0 — ICP, JTBD & GTM** — 3 ICP, JTBD, Voice of Customer, WTP, GTM
-   https://notebooklm.google.com/notebook/3df933e2-6e0c-4f28-9fad-57b2e14c9e2a
-3. **rePost 2.0 — Competitive Intelligence** — Western Bid, Nova Post, ShipStation, M&A
-   https://notebooklm.google.com/notebook/5d8c8355-b796-47df-b3a4-cf6af7a7a9d1
+1. **Strategy & Market** — https://notebooklm.google.com/notebook/cc5a0a64-1b03-42b8-b07d-1e52a2d1ddf5
+2. **ICP, JTBD & GTM** — https://notebooklm.google.com/notebook/3df933e2-6e0c-4f28-9fad-57b2e14c9e2a
+3. **Competitive Intelligence** — https://notebooklm.google.com/notebook/5d8c8355-b796-47df-b3a4-cf6af7a7a9d1
 
-> Доступ к самим NotebookLM нужно запросить у Влада. Полные ответы Lem собраны на https://repost-for-ivan.vercel.app
+> Доступ к самим NotebookLM нужно запросить у Влада. Полные ответы Lem собраны в `artifacts/`.
 
-## Как использовать этот скилл
+---
 
-Когда пользователь обсуждает rePost 2.0, вспомни этот контекст:
+## 📖 Инструкции для Claude — как использовать этот skill
 
-1. Если речь о ЦА — фокус на Etsy Pro / Shopify Mid в Украине. Anti-ICP жёстко отсекать.
-2. Если речь о продукте — продавать как «финансовую операционку», а не «улучшенную доставку». Якорь — P&L по заказу.
-3. Если речь о позиционировании — Logistics OS, не «труба для отправок».
-4. Если речь о возражениях — у клиента 5 главных страхов: дорого / Western Bid привычен / нет времени / привыкла так работать / не доверяет молодым.
-5. Если речь о каналах привлечения — закрытые FB-группы Etsy Україна, YouTube founder-led, Sellerhelp/EcomUA, Shopify App Store, Reddit r/EtsySellers.
+Когда пользователь обсуждает rePost 2.0, открой соответствующий артефакт через Read:
 
-Все детали и цитаты — в `DNA.md` рядом.
+| Запрос пользователя | Что прочитать |
+|---|---|
+| «Расскажи про целевую аудиторию / ICP / кому продаём» | `artifacts/02-icp-analysis.md` |
+| «Какое прорывное решение / killer feature / P&L» | `artifacts/03-killer-feature.md` |
+| «Боли клиента / страхи / что говорят на Reddit» | `artifacts/04-dna-client.md` |
+| «Возражения / триггеры покупки / трансформация» | `artifacts/04-dna-client.md` (раздел 4) |
+| «Лендинг / маркетинг / hooks / позиционирование» | `artifacts/05-positioning.md` |
+| «Конкуренты / Western Bid / Nova Post / ShipStation» | `artifacts/01-notebooks-summary.md` |
+| «Как Влад до этого додумался / история сессии» | `SESSION.md` |
+| «Цены / pricing / тарифы» | `artifacts/05-positioning.md` (секция Pricing hook) |
+
+### Принципы при работе
+
+1. **Если речь о ЦА** — фокус на Etsy Pro / Shopify Mid в Украине. Anti-ICP жёстко отсекать.
+2. **Если речь о продукте** — продавать как «финансовую операционку», а не «улучшенную доставку». Якорь — P&L по заказу.
+3. **Если речь о позиционировании** — Logistics OS, не «труба для отправок».
+4. **Если речь о возражениях** — у клиента 5 главных страхов: дорого / Western Bid привычен / нет времени / привыкла так работать / не доверяет молодым.
+5. **Если речь о каналах привлечения** — закрытые FB-группы Etsy Україна, YouTube founder-led, Sellerhelp/EcomUA, Shopify App Store, Reddit r/EtsySellers.
+6. **При генерации копирайта** — используй реальные цитаты из `04-dna-client.md`, говори голосом украинской женщины-предпринимательницы.
+
+### Tone of Voice
+Влад («свой пацан, взломавший систему») — разговорный стиль, антиперфекционизм, конкретика, без воды.

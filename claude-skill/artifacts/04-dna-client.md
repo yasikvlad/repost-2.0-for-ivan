@@ -1,7 +1,7 @@
-# ДНК Клиента rePost 2.0 — полный портрет с цитатами
+# Артефакт 04 — ДНК клиента (полный портрет)
 
-> Все цитаты — Voice of Customer из Reddit (r/Etsy, r/Shopify), Telegram-каналов, FB-групп Etsy Україна.
-> Извлечено из NotebookLM Lem (notebook ICP/JTBD) глубинными запросами 2026-05-11.
+> **Контекст:** Влад попросил применить скилл «ДНК Клиента» с данными из NotebookLM.
+> Claude сделал 4 глубинных запроса к Lem. Все цитаты — Voice of Customer из Reddit (r/Etsy, r/Shopify), Telegram-каналов, FB-групп Etsy Україна.
 
 ---
 
