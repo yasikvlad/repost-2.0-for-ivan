@@ -1,0 +1,708 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>rePost 2.0 — стратегический разбор для Ивана. От Владика с любовью</title>
+<meta name="description" content="Целевая аудитория, прорывное решение и полное ДНК Клиента для rePost 2.0. Личный подарок от Влада Яско Ивану." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        fontFamily: {
+          sans: ['Inter', 'system-ui', 'sans-serif'],
+          mono: ['JetBrains Mono', 'monospace'],
+        },
+        colors: {
+          ink: {
+            950: '#08090c',
+            900: '#0c0d12',
+            800: '#13141a',
+            700: '#1c1d25',
+            600: '#2a2c37',
+            500: '#3d3f4d',
+          },
+          accent: {
+            DEFAULT: '#fbbf24',
+            soft: '#fcd34d',
+            warm: '#f59e0b',
+          },
+        },
+      }
+    }
+  }
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  body { font-feature-settings: "ss01", "ss02", "cv11"; }
+  .grad-hero { background: radial-gradient(1200px 600px at 50% -10%, rgba(251,191,36,0.18), transparent 60%), linear-gradient(180deg, #08090c 0%, #0c0d12 100%); }
+  .quote-block { border-left: 3px solid #fbbf24; }
+  .glow-amber { box-shadow: 0 0 0 1px rgba(251,191,36,0.25), 0 20px 60px -20px rgba(251,191,36,0.35); }
+  .card { background: linear-gradient(180deg, rgba(28,29,37,0.6) 0%, rgba(19,20,26,0.6) 100%); }
+  .pulse-dot { animation: pulse 2.4s ease-in-out infinite; }
+  @keyframes pulse { 0%,100% { opacity: 1; transform: scale(1); } 50% { opacity: .55; transform: scale(.86); } }
+  details > summary { cursor: pointer; list-style: none; }
+  details > summary::-webkit-details-marker { display: none; }
+  details[open] .chev { transform: rotate(180deg); }
+  .chev { transition: transform .2s ease; }
+  .copy-btn:active { transform: translateY(1px); }
+  .toc-link { transition: color .15s ease, border-color .15s ease; }
+  .toc-link:hover { color: #fcd34d; border-color: #fbbf24; }
+  .msg-user { border-color: rgba(251,191,36,0.35); background: rgba(251,191,36,0.05); }
+  .msg-assistant { border-color: rgba(255,255,255,0.08); background: rgba(255,255,255,0.02); }
+</style>
+</head>
+<body class="bg-ink-950 text-slate-100 antialiased">
+
+<!-- Top nav -->
+<header class="sticky top-0 z-50 backdrop-blur bg-ink-950/70 border-b border-white/5">
+  <nav class="max-w-6xl mx-auto px-5 py-3 flex items-center justify-between text-sm">
+    <a href="#top" class="flex items-center gap-2 font-bold tracking-tight">
+      <span class="inline-block w-2 h-2 rounded-full bg-accent pulse-dot"></span>
+      <span>rePost 2.0 → Иван</span>
+    </a>
+    <div class="hidden md:flex items-center gap-5 text-slate-400">
+      <a href="#tldr" class="toc-link border-b border-transparent">TL;DR</a>
+      <a href="#audience" class="toc-link border-b border-transparent">ЦА</a>
+      <a href="#solution" class="toc-link border-b border-transparent">Решение</a>
+      <a href="#dna" class="toc-link border-b border-transparent">ДНК клиента</a>
+      <a href="#chat" class="toc-link border-b border-transparent">Сессия</a>
+      <a href="#install" class="toc-link border-b border-transparent">Установить</a>
+    </div>
+    <a href="#install" class="px-3.5 py-1.5 rounded-full bg-accent text-ink-950 font-semibold text-xs hover:bg-accent-soft transition">Установить себе</a>
+  </nav>
+</header>
+
+<!-- Hero -->
+<section id="top" class="grad-hero">
+  <div class="max-w-4xl mx-auto px-5 pt-20 pb-16 text-center">
+    <p class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-white/10 bg-white/5 text-xs text-slate-300 mb-6">
+      <span class="w-1.5 h-1.5 rounded-full bg-accent"></span>
+      Личный подарок · от Владика для Ивана
+    </p>
+    <h1 class="text-4xl md:text-6xl font-black tracking-tight leading-[1.05]">
+      rePost 2.0
+      <span class="block bg-gradient-to-r from-accent via-accent-soft to-accent-warm bg-clip-text text-transparent mt-2">стратегический разбор</span>
+    </h1>
+    <p class="mt-6 text-lg md:text-xl text-slate-400 max-w-2xl mx-auto leading-relaxed">
+      Кому продавать. Что строить. Почему именно это сработает.<br>
+      Полная выжимка из 3-х NotebookLM-баз и сессии с Claude Opus 4.7.
+    </p>
+    <div class="mt-10 flex flex-wrap items-center justify-center gap-3">
+      <a href="#tldr" class="px-5 py-3 rounded-full bg-accent text-ink-950 font-semibold hover:bg-accent-soft transition glow-amber">Прочитать выжимку</a>
+      <a href="#install" class="px-5 py-3 rounded-full border border-white/15 text-slate-100 font-medium hover:border-white/30 transition">Установить на свой Claude</a>
+    </div>
+    <div class="mt-12 inline-flex items-center gap-3 text-xs text-slate-500">
+      <span>Дата:</span><span class="font-mono">2026-05-11</span>
+      <span>·</span>
+      <span>Модель:</span><span class="font-mono">Claude Opus 4.7 (1M context)</span>
+    </div>
+  </div>
+</section>
+
+<!-- TL;DR -->
+<section id="tldr" class="max-w-5xl mx-auto px-5 py-20">
+  <div class="card border border-white/10 rounded-3xl p-8 md:p-12">
+    <p class="text-xs uppercase tracking-widest text-accent font-semibold mb-3">TL;DR — главное в одном экране</p>
+    <h2 class="text-3xl md:text-4xl font-bold mb-8">Один сегмент. Одно решение.</h2>
+
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="rounded-2xl border border-white/10 bg-ink-800/50 p-6">
+        <p class="text-xs uppercase tracking-widest text-slate-400 mb-3">🎯 Целевая аудитория</p>
+        <h3 class="text-xl font-bold mb-3">Украинские Etsy Pro / Shopify Mid</h3>
+        <ul class="space-y-2 text-slate-300 text-sm leading-relaxed">
+          <li>· 100–1000+ посылок в месяц</li>
+          <li>· Доход магазина $10k+/мес</li>
+          <li>· Уже есть наёмные сотрудники</li>
+          <li>· Готовность платить: <strong class="text-white">$150–500/мес</strong></li>
+          <li>· Рынок в Украине: ~35–40k Etsy + 5–10k Shopify</li>
+          <li>· До $1M ARR нужно ~333 клиента</li>
+        </ul>
+      </div>
+
+      <div class="rounded-2xl border border-accent/30 bg-accent/5 p-6">
+        <p class="text-xs uppercase tracking-widest text-accent mb-3">💎 Прорывное решение</p>
+        <h3 class="text-xl font-bold mb-3">Real-time P&amp;L по каждому заказу</h3>
+        <p class="text-slate-300 text-sm leading-relaxed">
+          Не «ещё одна служба доставки». А <strong class="text-white">финансовая операционка</strong>: продавец видит реальную чистую маржу по каждой посылке с учётом ВСЕХ скрытых логистических затрат — fuel surcharge, объёмный вес, страховка, комиссии Etsy/Shopify, возвраты, таможенные доплаты.
+        </p>
+        <p class="mt-3 text-xs text-slate-400 italic">Lock-in 10/10. Скопировать = 9/10. Конкуренты не успеют за 12–18 месяцев.</p>
+      </div>
+    </div>
+
+    <div class="mt-8 p-5 rounded-2xl bg-ink-900/70 border border-white/5">
+      <p class="text-sm text-slate-300 leading-relaxed">
+        <strong class="text-accent">Одной фразой:</strong> для украинских Etsy Pro / Shopify Mid (100+ посилок/мес) делаем не «улучшенную доставку», а финансовую операционку с real-time P&amp;L по каждой международной посылке — единственное место, где продавец увидит свою реальную маржу.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- Контекст -->
+<section class="max-w-5xl mx-auto px-5 py-12">
+  <div class="grid md:grid-cols-3 gap-4">
+    <div class="rounded-2xl border border-white/10 p-5">
+      <p class="text-3xl font-black text-accent">3</p>
+      <p class="text-xs uppercase tracking-widest text-slate-400 mt-1">NotebookLM-базы</p>
+      <p class="text-sm text-slate-300 mt-2">Strategy &amp; Market · ICP/JTBD · Competitive Intelligence</p>
+    </div>
+    <div class="rounded-2xl border border-white/10 p-5">
+      <p class="text-3xl font-black text-accent">200+</p>
+      <p class="text-xs uppercase tracking-widest text-slate-400 mt-1">Источников</p>
+      <p class="text-sm text-slate-300 mt-2">Reports · Reddit (r/Etsy, r/Shopify) · TG-каналы · сайты конкурентов</p>
+    </div>
+    <div class="rounded-2xl border border-white/10 p-5">
+      <p class="text-3xl font-black text-accent">7</p>
+      <p class="text-xs uppercase tracking-widest text-slate-400 mt-1">Глубинных запросов к Lem</p>
+      <p class="text-sm text-slate-300 mt-2">Полная выжимка ДНК клиента + Voice of Customer</p>
+    </div>
+  </div>
+</section>
+
+<!-- ЦА -->
+<section id="audience" class="max-w-5xl mx-auto px-5 py-20">
+  <p class="text-xs uppercase tracking-widest text-accent font-semibold mb-3">01 · Целевая аудитория</p>
+  <h2 class="text-3xl md:text-4xl font-bold mb-8">Кому продаём — и кого жёстко отсекаем</h2>
+
+  <div class="space-y-6">
+    <div class="rounded-2xl border border-accent/30 bg-accent/5 p-6">
+      <div class="flex items-start gap-3">
+        <div class="text-2xl">✅</div>
+        <div class="flex-1">
+          <h3 class="text-lg font-bold mb-3">ICP №1 — Etsy Pro / Shopify Mid в Украине</h3>
+          <div class="grid md:grid-cols-2 gap-x-8 gap-y-2 text-sm text-slate-300">
+            <div>· 100–1000+ посилок/мес</div>
+            <div>· $10k+/мес оборот магазина</div>
+            <div>· Уже есть нанятые сотрудники</div>
+            <div>· Команда от 3 до 20 человек</div>
+            <div>· Возраст 28–45, ядро 28–34</div>
+            <div>· ~80% женщины-фаундеры</div>
+            <div>· Города: Киев, Львов, Одесса + регионы</div>
+            <div>· Многие в эмиграции (PL, DE, ES)</div>
+          </div>
+          <p class="mt-4 text-sm text-slate-400">
+            <strong class="text-white">Что продают:</strong> крафтовые кожаные сумки, ошейники для животных, дизайнерская одежда (худи с этно), украшения, керамика, деревянный декор, наборы для вышивания, патриотическая атрибутика. Не дропшиппинг — собственное производство и персонализация.
+          </p>
+          <p class="mt-3 text-sm text-slate-400">
+            <strong class="text-white">WTP:</strong> $150–500/мес (как «замена найму одного логиста»)
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="rounded-2xl border border-red-500/30 bg-red-500/5 p-6">
+      <div class="flex items-start gap-3">
+        <div class="text-2xl">🚫</div>
+        <div class="flex-1">
+          <h3 class="text-lg font-bold mb-3">Anti-ICP — отсекать на онбординге жёстким фильтром</h3>
+          <ul class="space-y-2 text-sm text-slate-300">
+            <li>· <strong class="text-white">C2C-отправители</strong> (посылки родственникам)</li>
+            <li>· <strong class="text-white">Микро-продавцы</strong> &lt;10–30 посилок/мес</li>
+            <li>· <strong class="text-white">Дропшипперы</strong></li>
+          </ul>
+          <p class="mt-4 text-sm text-slate-400">
+            Нулевой WTP за SaaS, выбирают по самому дешёвому тарифу, генерируют 80% нагрузки на саппорт, убивают unit-экономику.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="rounded-2xl border border-slate-500/30 bg-slate-500/5 p-6">
+      <div class="flex items-start gap-3">
+        <div class="text-2xl">⏸</div>
+        <div class="flex-1">
+          <h3 class="text-lg font-bold mb-3">Откладываем на потом — НЕ в этом году</h3>
+          <ul class="space-y-3 text-sm text-slate-300">
+            <li><strong class="text-white">Sleeping Giant</strong> (мебель, эпоксидка, негабарит) — экстремальная боль и LTV $14–75k, но разбросаны, требуют concierge-онбординга, дорого достучаться, объём 5–50 отправок/мес</li>
+            <li><strong class="text-white">DTC-экспортеры в Польше/ЕС</strong> — «алый океан» с InPost, Sendcloud, Packeta. Без полноценной локализации не лезть</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Killer feature -->
+<section id="solution" class="max-w-5xl mx-auto px-5 py-20">
+  <p class="text-xs uppercase tracking-widest text-accent font-semibold mb-3">02 · Прорывное решение</p>
+  <h2 class="text-3xl md:text-4xl font-bold mb-2">Real-time P&amp;L дашборд по каждому заказу</h2>
+  <p class="text-slate-400 mb-8">Не «улучшенная доставка» — финансовая операционка. Превращает rePost из «трубы» в Logistics OS.</p>
+
+  <div class="rounded-2xl border border-white/10 overflow-hidden mb-8">
+    <table class="w-full text-sm">
+      <thead class="bg-white/5">
+        <tr class="text-left">
+          <th class="p-4 font-semibold text-slate-300">Кандидат на killer feature</th>
+          <th class="p-4 font-semibold text-slate-300 text-center">Скопировать</th>
+          <th class="p-4 font-semibold text-slate-300 text-center">Сила боли</th>
+          <th class="p-4 font-semibold text-slate-300 text-center">Lock-in</th>
+        </tr>
+      </thead>
+      <tbody class="divide-y divide-white/5">
+        <tr>
+          <td class="p-4">AI-онбординг 20 сек</td>
+          <td class="p-4 text-center text-slate-400">4/10</td>
+          <td class="p-4 text-center text-slate-400">8/10</td>
+          <td class="p-4 text-center text-red-400">3/10</td>
+        </tr>
+        <tr>
+          <td class="p-4">AI HS-коды / DDP-комплаенс</td>
+          <td class="p-4 text-center text-slate-300">8/10</td>
+          <td class="p-4 text-center text-slate-300">10/10</td>
+          <td class="p-4 text-center text-slate-300">8/10</td>
+        </tr>
+        <tr class="bg-accent/5">
+          <td class="p-4 font-bold text-accent">P&amp;L по заказу</td>
+          <td class="p-4 text-center font-bold text-accent">9/10</td>
+          <td class="p-4 text-center font-bold text-accent">9/10</td>
+          <td class="p-4 text-center font-bold text-accent">10/10</td>
+        </tr>
+        <tr>
+          <td class="p-4">Авто-возвраты с AI</td>
+          <td class="p-4 text-center text-slate-400">7/10</td>
+          <td class="p-4 text-center text-slate-400">7/10</td>
+          <td class="p-4 text-center text-slate-400">6/10</td>
+        </tr>
+        <tr>
+          <td class="p-4">Etsy Authorized Partner</td>
+          <td class="p-4 text-center text-slate-300">10/10</td>
+          <td class="p-4 text-center text-slate-300">9/10</td>
+          <td class="p-4 text-center text-slate-300">9/10*</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="text-xs text-slate-500 p-4 bg-ink-900">* зависит от бюрократии Etsy, не контролируется командой</p>
+  </div>
+
+  <div class="grid md:grid-cols-2 gap-4">
+    <div class="rounded-2xl border border-white/10 p-5">
+      <h4 class="font-bold mb-2 text-accent">Почему именно P&amp;L</h4>
+      <ul class="text-sm text-slate-300 space-y-2">
+        <li>1. Никто не скопирует за 12–18 мес — у Western Bid и Nova Post нет финтех-ДНК; ShipStation не имеет доступа к скрытым комиссиям восточноевропейских цепочек.</li>
+        <li>2. Бьёт в самый неочевидный страх — «работаю в минус и не вижу этого». В VOC: <em>«shipping fees вбивають margin»</em>.</li>
+        <li>3. Lock-in 10/10. Селлер заходит каждый день проверять прибыль → стоимость ухода = ослепнуть.</li>
+        <li>4. Реалистично для $2M ARR — софтверная задача, не нужны склады.</li>
+        <li>5. Меняет позиционирование «труба» → «Logistics OS» → даёт мультипликатор 5x+ при экзите.</li>
+      </ul>
+    </div>
+    <div class="rounded-2xl border border-white/10 p-5">
+      <h4 class="font-bold mb-2 text-accent">Голос клиента — почему болит</h4>
+      <blockquote class="quote-block pl-4 text-sm text-slate-300 italic mb-3">«Shipping fees вбивають margin»</blockquote>
+      <blockquote class="quote-block pl-4 text-sm text-slate-300 italic mb-3">«Сколько реально стоит мой маржинальный доход после всех логистических поборов?»</blockquote>
+      <blockquote class="quote-block pl-4 text-sm text-slate-300 italic">«I'm honestly shaking because even though customers have paid €32 for shipping, it's more than likely that the bills will be much higher and I'll lose money with each transaction»</blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- ДНК клиента -->
+<section id="dna" class="max-w-5xl mx-auto px-5 py-20">
+  <p class="text-xs uppercase tracking-widest text-accent font-semibold mb-3">03 · ДНК клиента</p>
+  <h2 class="text-3xl md:text-4xl font-bold mb-2">Полный психологический портрет</h2>
+  <p class="text-slate-400 mb-8">Данные выкачаны из NotebookLM Lem — Reddit r/Etsy/r/Shopify, Telegram-каналы, FB-группы.</p>
+
+  <!-- Блок 1: Идентичность -->
+  <details open class="mb-4 rounded-2xl border border-white/10 overflow-hidden">
+    <summary class="p-5 bg-white/5 flex items-center justify-between font-semibold">
+      <span>① Идентичность, ценности, мировоззрение</span>
+      <svg class="chev w-4 h-4" viewBox="0 0 20 20" fill="currentColor"><path d="M5 8l5 5 5-5"/></svg>
+    </summary>
+    <div class="p-6 space-y-5 text-sm text-slate-300">
+      <div>
+        <h4 class="font-bold text-white mb-2">Возраст и жизненный этап</h4>
+        <p>28–45 лет (ядро в Украине: 28–34). Уже переросли стадию «хобби по вечерам». Многие — матери в декрете, превратившие хобби в full-time. Ушли из найма после стабильных $10k+. Война и инфляция превратили дело в главный источник выживания семьи.</p>
+      </div>
+      <div>
+        <h4 class="font-bold text-white mb-2">Пол и принятие решений</h4>
+        <p>~80% женщины-фаундеры. На этапе масштабирования подключаются мужья (семейные подряды) или нанимаются мужчины на склады. В команде формируется Buying Committee: инициатор поиска решения — операционный менеджер/логист, который тонет в рутине; финальное решение — фаундер.</p>
+      </div>
+      <div>
+        <h4 class="font-bold text-white mb-2">География</h4>
+        <p>Бизнес-хабы: Киев, Львов, Одесса. Сильные производства в регионах: Чернигов, Винница, Харьков, Днепр, Ивано-Франковск. Многие управляют магазином из эмиграции (Польша, Германия, Испания), производство часто остаётся в Украине.</p>
+      </div>
+      <div>
+        <h4 class="font-bold text-white mb-2">Идентичность — кем себя называют</h4>
+        <p>Эволюция: больше не «мастер» или «художница». Теперь — «бренд», «производство», «small business owner», «команда». Хотят, чтобы американский/европейский покупатель воспринимал их не как «рискованного маленького продавца из Восточной Европы», а как глобальный бренд уровня Amazon.</p>
+        <blockquote class="quote-block pl-4 mt-3 italic">«Довелося собі визнати підприємцем»</blockquote>
+      </div>
+      <div>
+        <h4 class="font-bold text-white mb-2">Мечты</h4>
+        <p>Масштабироваться без потери рассудка, не раздувая штат. Мечтают о системности: чтобы процессы работали как часы в Q4, чтобы можно было уйти в отпуск. Полностью контролировать клиентский опыт (branded tracking) → возвращающиеся покупатели, рост LTV.</p>
+      </div>
+      <div>
+        <h4 class="font-bold text-white mb-2">Ценности</h4>
+        <p>Свобода и время · Независимость (для 64% магазин — способ справиться с ростом стоимости жизни, для 29% — единственный источник дохода) · Лояльность клиентов и трепет к рейтингу.</p>
+      </div>
+    </div>
+  </details>
+
+  <!-- Блок 2: Боли -->
+  <details class="mb-4 rounded-2xl border border-white/10 overflow-hidden">
+    <summary class="p-5 bg-white/5 flex items-center justify-between font-semibold">
+      <span>② Боли, страхи, эмоции, триггерные ситуации</span>
+      <svg class="chev w-4 h-4" viewBox="0 0 20 20" fill="currentColor"><path d="M5 8l5 5 5-5"/></svg>
+    </summary>
+    <div class="p-6 space-y-6 text-sm text-slate-300">
+
+      <div>
+        <h4 class="font-bold text-white mb-3">ТОП-5 болей (что разрушает каждый день)</h4>
+        <ol class="list-decimal pl-5 space-y-3">
+          <li><strong>Ручной копипаст и адская рутина</strong> — &gt;100 заказов превращают логистику в механический ад.<br><em class="text-slate-400">«Мій менеджер витрачає по три години щодня просто на безкінечний копіпаст трекінгів в Shopify... На 20 замовленнях це ще терпимо, на 200 — уже катастрофа»</em></li>
+          <li><strong>Скандалы с покупателями из-за таможни</strong> — клиент в ЕС/UK отказывается платить налог при получении.<br><em class="text-slate-400">«Маємо постійні проблеми з DDP до Європи, клієнти влаштовують скандали через ПДВ при отриманні»</em></li>
+          <li><strong>Реальные штрафы из-за HS-кодов и багов</strong> — Shopify берёт стоимость доставки вместо товара.<br><em class="text-slate-400">«Shopify генерує інвойси на основі вартості доставки, а не товару. Нас через це ледь не оштрафували!»</em></li>
+          <li><strong>Заморозка денег и блокировки от Etsy</strong> — алгоритмы Etsy безжалостны к проблемам с трекингом.<br><em class="text-slate-400">«Etsy знову заблокував кошти через те, що трекінг не оновився вчасно. Допоможіть!»</em></li>
+          <li><strong>Непредсказуемая стоимость доставки</strong> — клиент оплатил €32, итоговый счёт от перевозчика выше.<br><em class="text-slate-400">«I'm honestly shaking because even though customers have paid €32 for shipping, it's more than likely that the bills will be much higher and I'll lose money with each transaction»</em></li>
+        </ol>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-white mb-3">ТОП-5 страхов (3 ночи, не спит)</h4>
+        <ul class="space-y-3">
+          <li>· <strong>Перманентный бан магазина</strong> — годы работы в один клик.<br><em class="text-slate-400">«Довбане етсі заблокувало магазин! 4 роки над ним пахав, а тут незворотній бан. Дістали!»</em></li>
+          <li>· <strong>Крах в эмиграции</strong> — Etsy = единственное средство выживания семьи.<br><em class="text-slate-400">«Etsy left me hanging: lost €2200 + shipping, products gone... My family with a 3yo depends on this. Sellers, beware!»</em></li>
+          <li>· <strong>Одна ошибка с таможней разрушит всё</strong> — IOSS, LUCID, штрафы.</li>
+          <li>· <strong>Синдром самозванки</strong> — «моё искусство недостаточно хорошее».<br><em class="text-slate-400">«I've been attempting to sell on Etsy for a month with no sales and I genuinely am starting to think my art isn't good enough»</em></li>
+          <li>· <strong>Клеймо страны</strong> — «иностранцы перестанут покупать из-за войны и задержек».</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-white mb-3">ТОП-5 ежедневных эмоций</h4>
+        <ul class="grid md:grid-cols-2 gap-2">
+          <li class="rounded-lg bg-ink-800/60 border border-white/5 p-3"><strong class="text-accent">Паника</strong> — каждый раз, когда покупатель пишет «где моя посылка?»</li>
+          <li class="rounded-lg bg-ink-800/60 border border-white/5 p-3"><strong class="text-accent">Выгорание</strong> — творец + логист + саппорт в одном лице</li>
+          <li class="rounded-lg bg-ink-800/60 border border-white/5 p-3"><strong class="text-accent">Бессилие</strong> — Etsy автоматически вернул деньги покупателю</li>
+          <li class="rounded-lg bg-ink-800/60 border border-white/5 p-3"><strong class="text-accent">Тревога</strong> — постоянное ожидание подвоха</li>
+          <li class="rounded-lg bg-ink-800/60 border border-white/5 p-3"><strong class="text-accent">Стыд / вина</strong> — оправдываться перед клиентом за задержку</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-white mb-3">ТОП-5 триггерных ситуаций («дальше так нельзя»)</h4>
+        <ol class="list-decimal pl-5 space-y-2">
+          <li><strong>Q4-аврал.</strong> Чёрная пятница и Рождество. Объём удваивается, ручная система ломается. <em class="text-slate-400">«Peak season — Q4 — це місяць жаху. Нам треба рішення до жовтня.»</em></li>
+          <li><strong>Скандал с пошлинами + 1★.</strong> Клиент из Германии отказывается забирать посылку, оставляет разгромный отзыв.</li>
+          <li><strong>Первая 1★ за логистику</strong> на безупречном 5-звёздном магазине. <em class="text-slate-400">«The tracking number had to be entered directly on the USPS website... Etsy didn't update it, and the customer panicked and left a 1-star review»</em></li>
+          <li><strong>Внезапная блокировка денег</strong> — Etsy накладывает payment reserve.</li>
+          <li><strong>Уволился логист.</strong> Сотрудник, который держал хаос «в голове», ушёл. <em class="text-slate-400">«My operations manager quit because the shipping process was too chaotic»</em></li>
+        </ol>
+      </div>
+    </div>
+  </details>
+
+  <!-- Блок 3: Прошлый опыт + мифы -->
+  <details class="mb-4 rounded-2xl border border-white/10 overflow-hidden">
+    <summary class="p-5 bg-white/5 flex items-center justify-between font-semibold">
+      <span>③ Прошлый опыт, мифы, барьеры миграции</span>
+      <svg class="chev w-4 h-4" viewBox="0 0 20 20" fill="currentColor"><path d="M5 8l5 5 5-5"/></svg>
+    </summary>
+    <div class="p-6 space-y-6 text-sm text-slate-300">
+
+      <div>
+        <h4 class="font-bold text-white mb-3">Что уже пробовала</h4>
+        <div class="space-y-3">
+          <div class="rounded-lg bg-ink-800/60 border border-white/5 p-4">
+            <p class="font-semibold text-white">Western Bid</p>
+            <p class="text-emerald-400 text-xs mt-1">+ Безальтернативный приём PayPal: <em>«такого сервісу більше для нас просто немає»</em></p>
+            <p class="text-red-400 text-xs">− Поддержка молчит, склад жёстко реджектит: <em>«Western Bid завернув мою посилку через якусь плівку, відправка зривається!»</em></p>
+          </div>
+          <div class="rounded-lg bg-ink-800/60 border border-white/5 p-4">
+            <p class="font-semibold text-white">Кабинеты Укрпошты / Nova Post вручную</p>
+            <p class="text-emerald-400 text-xs mt-1">+ Бесплатно</p>
+            <p class="text-red-400 text-xs">− Ад копипаста + плохой трекинг: <em>«Скільки реально йде посилка? Укрпошта каже одне, а по трекінгу зовсім інше.»</em></p>
+          </div>
+          <div class="rounded-lg bg-ink-800/60 border border-white/5 p-4">
+            <p class="font-semibold text-white">Shopify Shipping</p>
+            <p class="text-emerald-400 text-xs mt-1">+ Всё внутри магазина</p>
+            <p class="text-red-400 text-xs">− Баги с инвойсами и риск штрафов: <em>«Shopify is using the shipping costs to fill out customs forms, not the retail price, and we are about to get fined!»</em></p>
+          </div>
+          <div class="rounded-lg bg-ink-800/60 border border-white/5 p-4">
+            <p class="font-semibold text-white">Easyship / ShipStation</p>
+            <p class="text-emerald-400 text-xs mt-1">+ Мульти-курьер, автоматизация при больших объёмах</p>
+            <p class="text-red-400 text-xs">− Цена + нет локальной адаптации: <em>«10x increase in Shipstation monthly fee. Alternatives?»</em></p>
+          </div>
+          <div class="rounded-lg bg-ink-800/60 border border-white/5 p-4">
+            <p class="font-semibold text-white">KeyCRM</p>
+            <p class="text-emerald-400 text-xs mt-1">+ <em>«найкраще CRM для роботи з маркетплейсами... звільняє час»</em>; адаптация команды за 2 недели</p>
+            <p class="text-red-400 text-xs">− Не rate-shopper, не закрывает международный комплаенс</p>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-white mb-3">ТОП-5 мифов в её голове</h4>
+        <ul class="space-y-2">
+          <li>· <em>«SaaS — це для великих корпорацій, не для малого бізнесу»</em></li>
+          <li>· <em>«Безкоштовного кабінету Укрпошти/форвардера мені цілком вистачає»</em> (иллюзия экономии — не считает часы команды)</li>
+          <li>· <em>«Ми звикли працювати так, як працюємо»</em> (хаос как норма)</li>
+          <li>· <em>«Мій продукт занадто специфічний (ручна робота/негабарит), алгоритм його не прорахує»</em></li>
+          <li>· <em>«Сторонній додаток обов'язково конфліктуватиме з моїм магазином / зламає чекаут»</em></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-white mb-3">5 препятствий миграции</h4>
+        <ol class="list-decimal pl-5 space-y-2">
+          <li><strong>Страх сломать работающий, хоть и хрупкий процесс</strong> (downtime)</li>
+          <li><strong>Цена</strong> — фиксированная подписка пугает в нестабильной сезонности</li>
+          <li><strong>Нет времени на обучение команды</strong> — рутина съедает 80% времени</li>
+          <li><strong>Недоверие к молодым игрокам</strong></li>
+          <li><strong>Привычка к workaround-костылям</strong> вместо настоящей автоматизации</li>
+        </ol>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-white mb-3">Чего НЕ хочет делать</h4>
+        <ul class="space-y-2">
+          <li>· <em>«Я не хочу наймати ще одну людину лише для копіпасту»</em></li>
+          <li>· <em>«Чи є нормальна альтернатива консолідаціям, щоб усе підтягувалось по API без танців з бубном?»</em></li>
+          <li>· Не хочет рисковать в Q4: <em>«Нам треба рішення до жовтня»</em></li>
+          <li>· Не хочет сама подбирать таможенные коды и платить штрафы за ошибки системы</li>
+          <li>· Не хочет иметь дело с разъярёнными клиентами из-за DAP: <em>«Я хочу DDP, але не хочу потім розгрібати refunds і adjustments»</em></li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+  <!-- Блок 4: Трансформация + триггеры покупки -->
+  <details class="mb-4 rounded-2xl border border-white/10 overflow-hidden">
+    <summary class="p-5 bg-white/5 flex items-center justify-between font-semibold">
+      <span>④ Трансформация, возражения, триггеры покупки</span>
+      <svg class="chev w-4 h-4" viewBox="0 0 20 20" fill="currentColor"><path d="M5 8l5 5 5-5"/></svg>
+    </summary>
+    <div class="p-6 space-y-6 text-sm text-slate-300">
+
+      <div>
+        <h4 class="font-bold text-white mb-3">Волшебная трансформация (5 результатов)</h4>
+        <ol class="list-decimal pl-5 space-y-2">
+          <li><strong>Эмоции:</strong> вместо паники и выгорания — спокойствие и контроль</li>
+          <li><strong>День:</strong> не 3–4 часа копипаста, а «100 посилок за 20 секунд»</li>
+          <li><strong>Освобождение времени:</strong> 80% операционного времени → креатив, новые коллекции, семья</li>
+          <li><strong>Восприятие себя:</strong> из «ремесленника-кустаря» в CEO глобального бренда уровня Amazon</li>
+          <li><strong>Команда и клиенты:</strong> процесс не зависит от одного логиста; покупатели получают branded tracking, нет сюрпризов с налогами → 5★ отзывы</li>
+        </ol>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-white mb-3">Пост-трансформационные цитаты (как мечтает услышать)</h4>
+        <blockquote class="quote-block pl-4 italic">«Wow, the tracking was just like Amazon's! No hidden fees at customs!» — клиент</blockquote>
+        <blockquote class="quote-block pl-4 italic mt-2">«Нарешті ти вечорами зі мною, а не з накладними Укрпошти.» — муж</blockquote>
+        <blockquote class="quote-block pl-4 italic mt-2">«Те, що я робила пів дня, тепер робиться за секунди. Вся логістика під єдиним капотом.» — менеджер</blockquote>
+        <blockquote class="quote-block pl-4 italic mt-2">«Як ти встигаєш запускати нові колекції в Q4? Я взагалі не сплю через ці відправки. Я хочу так само!» — конкурентка</blockquote>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-white mb-3">ТОП-5 возражений + скрытый страх</h4>
+        <div class="space-y-3">
+          <div class="rounded-lg bg-ink-800/60 border border-white/5 p-3">
+            <p class="font-semibold text-white">«SaaS-підписка — це дорого»</p>
+            <p class="text-xs text-slate-400 mt-1">Скрытый страх: ещё одна трата в нестабильной сезонности</p>
+          </div>
+          <div class="rounded-lg bg-ink-800/60 border border-white/5 p-3">
+            <p class="font-semibold text-white">«Мені цілком вистачає безкоштовного кабінету»</p>
+            <p class="text-xs text-slate-400 mt-1">Скрытый страх: переход = боль, легче терпеть привычный дискомфорт</p>
+          </div>
+          <div class="rounded-lg bg-ink-800/60 border border-white/5 p-3">
+            <p class="font-semibold text-white">«Немає часу на налаштування інтеграції»</p>
+            <p class="text-xs text-slate-400 mt-1">Скрытый страх: даунтайма — если API сломается, магазин остановится</p>
+          </div>
+          <div class="rounded-lg bg-ink-800/60 border border-white/5 p-3">
+            <p class="font-semibold text-white">«Ми звикли працювати так, як працюємо»</p>
+            <p class="text-xs text-slate-400 mt-1">Скрытый страх: потери контроля + синдром самозванки</p>
+          </div>
+          <div class="rounded-lg bg-ink-800/60 border border-white/5 p-3">
+            <p class="font-semibold text-white">«Хто ви такі?» / Недоверие</p>
+            <p class="text-xs text-slate-400 mt-1">Скрытый страх: международная доставка = репутация магазина, риск с молодым стартапом</p>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-white mb-3">Что должна увидеть, чтобы поверить</h4>
+        <ul class="space-y-2">
+          <li>· <strong>Реальные отзывы узнаваемых украинских/европейских селлеров</strong> — кейсы «таких же, как я»</li>
+          <li>· <strong>Логотипы партнёрств</strong> — Shopify Partner, Etsy интеграция, DHL, FedEx, Nova Post</li>
+          <li>· <strong>Демо-видео:</strong> 100 заказов → галочки → за 5 секунд готовые лейблы + таможенные инвойсы</li>
+          <li>· <strong>Прозрачный ROI-калькулятор:</strong> экономия времени и денег vs зарплата дополнительного упаковщика</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-white mb-3">Триггеры покупки (финальная капля)</h4>
+        <ul class="space-y-2">
+          <li>· Аврал высокого сезона (Q4): «нам треба рішення до жовтня»</li>
+          <li>· Увольнение логиста</li>
+          <li>· Бан / payment hold от маркетплейса</li>
+          <li>· Болезненный финансовый удар: штраф на границе ЕС или 1★ за логистику</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-white mb-3">Где её достать</h4>
+        <ul class="space-y-2">
+          <li>· <strong>Закрытые FB-группы и TG-чаты</strong> — Etsy Україна, профильные чаты Shopify</li>
+          <li>· <strong>YouTube founder-led контент</strong> — «Как избежать штрафов за HS-код»</li>
+          <li>· <strong>Партнёрства со школами e-commerce</strong> — Sellerhelp, EcomUA</li>
+          <li>· <strong>Shopify App Store / Etsy App Directory</strong> — органика по «shipping labels», «customs automation»</li>
+          <li>· <strong>Reddit</strong> — r/EtsySellers, r/Shopify</li>
+        </ul>
+      </div>
+    </div>
+  </details>
+</section>
+
+<!-- Notebooks -->
+<section class="max-w-5xl mx-auto px-5 py-20">
+  <p class="text-xs uppercase tracking-widest text-accent font-semibold mb-3">04 · Источники</p>
+  <h2 class="text-3xl md:text-4xl font-bold mb-2">3 NotebookLM-базы</h2>
+  <p class="text-slate-400 mb-8">Доступ к самим NotebookLM нужно запросить у Влада отдельно. Полные ответы Lem встроены в эту страницу выше.</p>
+
+  <div class="grid md:grid-cols-3 gap-4">
+    <a href="https://notebooklm.google.com/notebook/cc5a0a64-1b03-42b8-b07d-1e52a2d1ddf5" target="_blank" rel="noopener" class="rounded-2xl border border-white/10 hover:border-accent/40 p-5 transition group">
+      <div class="text-xs uppercase tracking-widest text-accent mb-2">Notebook 1</div>
+      <h4 class="font-bold mb-2 group-hover:text-accent transition">Strategy &amp; Market</h4>
+      <p class="text-xs text-slate-400">TAM/SAM/SOM, юнит-экономика, SaaS valuation, регуляторика ЕС, бенчмарки конкурентов</p>
+    </a>
+    <a href="https://notebooklm.google.com/notebook/3df933e2-6e0c-4f28-9fad-57b2e14c9e2a" target="_blank" rel="noopener" class="rounded-2xl border border-white/10 hover:border-accent/40 p-5 transition group">
+      <div class="text-xs uppercase tracking-widest text-accent mb-2">Notebook 2</div>
+      <h4 class="font-bold mb-2 group-hover:text-accent transition">ICP, JTBD &amp; GTM</h4>
+      <p class="text-xs text-slate-400">3 ICP, JTBD, Voice of Customer (Reddit r/Etsy, r/Shopify), WTP, GTM-каналы</p>
+    </a>
+    <a href="https://notebooklm.google.com/notebook/5d8c8355-b796-47df-b3a4-cf6af7a7a9d1" target="_blank" rel="noopener" class="rounded-2xl border border-white/10 hover:border-accent/40 p-5 transition group">
+      <div class="text-xs uppercase tracking-widest text-accent mb-2">Notebook 3</div>
+      <h4 class="font-bold mb-2 group-hover:text-accent transition">Competitive Intelligence</h4>
+      <p class="text-xs text-slate-400">Western Bid, Nova Post, ShipStation, SkladUSA, Sendcloud — глубокий разбор + M&amp;A сценарии</p>
+    </a>
+  </div>
+</section>
+
+<!-- Сессия чата -->
+<section id="chat" class="max-w-5xl mx-auto px-5 py-20">
+  <p class="text-xs uppercase tracking-widest text-accent font-semibold mb-3">05 · Полная сессия</p>
+  <h2 class="text-3xl md:text-4xl font-bold mb-2">История чата с Claude Opus 4.7</h2>
+  <p class="text-slate-400 mb-8">Все вопросы Влада и ответы модели по порядку. Можно проследить, как из 3 ноутбуков вышла финальная стратегия.</p>
+
+  <div class="space-y-4">
+
+    <article class="msg-user rounded-2xl border p-5">
+      <div class="text-xs uppercase tracking-widest text-accent mb-2">Влад · сообщение 1</div>
+      <p class="text-sm text-slate-300 leading-relaxed">Брат, у тебя есть скилл NotebookLM. Я хочу, чтобы ты пошёл во все эти документы, изучил, что там внутри. Здесь есть исследования по конкурентам, целевой аудитории и клиентам. Изучи это всё и приди ко мне, когда всё изучишь. Дальше будем с этими данными работать.</p>
+      <p class="text-xs text-slate-500 mt-2">+ 3 ссылки на NotebookLM (см. выше)</p>
+    </article>
+
+    <article class="msg-assistant rounded-2xl border p-5">
+      <div class="text-xs uppercase tracking-widest text-slate-400 mb-2">Claude · ответ 1</div>
+      <p class="text-sm text-slate-300 leading-relaxed">Опросил все 3 ноутбука. Это единая стратегическая база по rePost 2.0 (украинский логистический сервис → SaaS-платформа для cross-border продавцов), разрезанная по углам:</p>
+      <ul class="text-sm text-slate-300 mt-3 space-y-1">
+        <li>· <strong>Notebook 1:</strong> рынок, юнит-экономика, SaaS-оценка, регуляторика ЕС, бенчмарки конкурентов</li>
+        <li>· <strong>Notebook 2:</strong> ICP, JTBD, Voice of Customer, WTP, GTM</li>
+        <li>· <strong>Notebook 3:</strong> глубокий разбор каждого конкурента, угрозы, M&amp;A-сценарии</li>
+      </ul>
+      <p class="text-sm text-slate-300 mt-3">rePost 2.0 сейчас: $2M ARR, ~300 клиентов. Цель: $20M ARR, оценка $100M+, экзит к Thoma Bravo. Главный конкурент — Western Bid; стратегическая угроза — Nova Post Global. ICP в 3 сегментах: Etsy Pro/Shopify Mid · Sleeping Giant (премиум/негабарит) · DTC в ЕС. Anti-ICP: дропшипперы, C2C, micro &lt;10 посилок.</p>
+    </article>
+
+    <article class="msg-user rounded-2xl border p-5">
+      <div class="text-xs uppercase tracking-widest text-accent mb-2">Влад · сообщение 2</div>
+      <p class="text-sm text-slate-300 leading-relaxed">Найди мне топ-1 сегмент, на ком фокусироваться с учётом моего продукта, какой целевой аудитории продавать, и какое одно ключевое прорывное решение я должен принять, чтобы сделать сервис уникальным. Используй максимум данных из Lem. На выходе — ответ в виде «вот целевая аудитория, вот такой продукт мне нужно для неё делать».</p>
+    </article>
+
+    <article class="msg-assistant rounded-2xl border p-5">
+      <div class="text-xs uppercase tracking-widest text-slate-400 mb-2">Claude · ответ 2</div>
+      <p class="text-sm text-slate-300 leading-relaxed">Задал Lem два острых вопроса (сравнение 3 ICP по 8 критериям + сравнение 5 killer features по 3 критериям). Вердикт:</p>
+      <p class="text-sm text-slate-300 mt-3"><strong class="text-accent">ЦА:</strong> украинские Etsy Pro / Shopify Mid (100–1000+ посилок/мес, WTP $150–500/мес, ~35–40k активных в Украине).</p>
+      <p class="text-sm text-slate-300 mt-2"><strong class="text-accent">Решение:</strong> Real-time P&amp;L дашборд по каждому заказу. Lock-in 10/10, скопировать 9/10. Превращает rePost из «трубы» в Logistics OS.</p>
+      <p class="text-sm text-slate-300 mt-3"><strong>НЕ фокусироваться:</strong> Sleeping Giant и DTC ЕС в этом году. Anti-ICP — отсекать жёстким фильтром на онбординге.</p>
+    </article>
+
+    <article class="msg-user rounded-2xl border p-5">
+      <div class="text-xs uppercase tracking-widest text-accent mb-2">Влад · сообщение 3</div>
+      <p class="text-sm text-slate-300 leading-relaxed">Используй скилл «ДНК Клиента». Вытащи из Lem всё, что необходимо, чтобы применить этот скилл.</p>
+    </article>
+
+    <article class="msg-assistant rounded-2xl border p-5">
+      <div class="text-xs uppercase tracking-widest text-slate-400 mb-2">Claude · ответ 3</div>
+      <p class="text-sm text-slate-300 leading-relaxed">Сделал 4 глубинных запроса к Lem по структуре скилла:</p>
+      <ol class="text-sm text-slate-300 mt-2 space-y-1 list-decimal pl-5">
+        <li>Демография + идентичность + ценности</li>
+        <li>Боли + страхи + эмоции + триггеры</li>
+        <li>Прошлый опыт + мифы + барьеры миграции</li>
+        <li>Трансформация + возражения + триггеры покупки</li>
+      </ol>
+      <p class="text-sm text-slate-300 mt-3">Получил полный портрет с десятками реальных цитат на украинском и английском из Reddit, Telegram, FB-групп. Все данные — выше в разделе «ДНК клиента».</p>
+    </article>
+
+    <article class="msg-user rounded-2xl border p-5">
+      <div class="text-xs uppercase tracking-widest text-accent mb-2">Влад · сообщение 4</div>
+      <p class="text-sm text-slate-300 leading-relaxed">Теперь всё, что мы делали здесь, для Ивана: задеплой на Vercel в HTML со ссылками на все документы и историю чата. Выгрузи на GitHub, чтобы Иван мог одной кнопкой установить себе на Claude. Подпиши с любовью для Ивана. От Владика.</p>
+    </article>
+
+    <article class="msg-assistant rounded-2xl border p-5">
+      <div class="text-xs uppercase tracking-widest text-slate-400 mb-2">Claude · ответ 4</div>
+      <p class="text-sm text-slate-300 leading-relaxed">Ты сейчас на этой странице 👋 Ниже — install-кнопка для Claude Code.</p>
+    </article>
+
+  </div>
+</section>
+
+<!-- Install -->
+<section id="install" class="max-w-5xl mx-auto px-5 py-20">
+  <p class="text-xs uppercase tracking-widest text-accent font-semibold mb-3">06 · Установить себе</p>
+  <h2 class="text-3xl md:text-4xl font-bold mb-2">Один клик — и rePost-знания у тебя в Claude</h2>
+  <p class="text-slate-400 mb-8">Установит Claude-skill: вся стратегия, ДНК клиента, ссылки на ноутбуки. Активируется командой <code class="font-mono text-accent bg-ink-800 px-2 py-0.5 rounded">/repost-2.0</code> в любой сессии Claude Code.</p>
+
+  <div class="rounded-2xl border border-accent/30 bg-accent/5 p-6 mb-6">
+    <p class="text-sm text-slate-300 mb-3">Открой Terminal и вставь одну команду:</p>
+    <div class="flex items-stretch gap-2">
+      <pre id="install-cmd" class="flex-1 bg-ink-900 border border-white/10 rounded-xl p-4 font-mono text-xs text-accent overflow-x-auto"><code>curl -fsSL https://repost-for-ivan.vercel.app/install.sh | bash</code></pre>
+      <button onclick="navigator.clipboard.writeText(document.querySelector('#install-cmd code').textContent); this.textContent='✓ Скопировано'" class="copy-btn px-4 rounded-xl bg-accent text-ink-950 font-semibold text-sm hover:bg-accent-soft transition">Скопировать</button>
+    </div>
+    <p class="text-xs text-slate-500 mt-3">Скрипт создаёт <span class="font-mono">~/.claude/skills/repost-2.0/SKILL.md</span> и пишет одну строку в твой <span class="font-mono">MEMORY.md</span>. Ничего больше не трогает. Безопасно.</p>
+  </div>
+
+  <details class="rounded-2xl border border-white/10 p-5">
+    <summary class="font-semibold flex items-center justify-between">
+      <span>Что внутри install-скрипта (если хочешь проверить)</span>
+      <svg class="chev w-4 h-4" viewBox="0 0 20 20" fill="currentColor"><path d="M5 8l5 5 5-5"/></svg>
+    </summary>
+    <pre class="mt-4 bg-ink-900 border border-white/10 rounded-xl p-4 font-mono text-xs overflow-x-auto"><code>#!/usr/bin/env bash
+set -e
+SKILL_DIR="$HOME/.claude/skills/repost-2.0"
+mkdir -p "$SKILL_DIR"
+curl -fsSL https://raw.githubusercontent.com/yasikvlad/repost-2.0-for-ivan/main/claude-skill/SKILL.md -o "$SKILL_DIR/SKILL.md"
+echo "✅ Установлено! Запусти Claude Code и используй /repost-2.0"
+</code></pre>
+  </details>
+
+  <div class="grid md:grid-cols-2 gap-4 mt-6">
+    <a href="https://github.com/yasikvlad/repost-2.0-for-ivan" target="_blank" rel="noopener" class="rounded-2xl border border-white/10 hover:border-accent/40 p-5 transition group">
+      <div class="text-xs uppercase tracking-widest text-accent mb-2">GitHub</div>
+      <h4 class="font-bold mb-1 group-hover:text-accent transition">Исходники → github.com/yasikvlad/repost-2.0-for-ivan</h4>
+      <p class="text-xs text-slate-400">Skill, install.sh, html — всё открыто</p>
+    </a>
+    <a href="https://repost-for-ivan.vercel.app" target="_blank" rel="noopener" class="rounded-2xl border border-white/10 hover:border-accent/40 p-5 transition group">
+      <div class="text-xs uppercase tracking-widest text-accent mb-2">Vercel</div>
+      <h4 class="font-bold mb-1 group-hover:text-accent transition">Эта страница</h4>
+      <p class="text-xs text-slate-400">repost-for-ivan.vercel.app</p>
+    </a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="border-t border-white/5 mt-10">
+  <div class="max-w-4xl mx-auto px-5 py-16 text-center">
+    <p class="text-2xl md:text-3xl font-bold tracking-tight bg-gradient-to-r from-accent via-accent-soft to-accent-warm bg-clip-text text-transparent">
+      С любовью для Ивана 💛
+    </p>
+    <p class="mt-3 text-slate-400">от Владика</p>
+    <p class="mt-8 text-xs text-slate-500">
+      Сделано в Claude Code · Opus 4.7 · 2026-05-11<br>
+      Данные: Google NotebookLM (3 базы, 200+ источников)
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>
